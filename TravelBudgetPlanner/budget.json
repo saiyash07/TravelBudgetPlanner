@@ -1,0 +1,13 @@
+{
+  "trip_name": "Manali Vacation",
+  "num_people": 2,
+  "num_days": 4,
+  "categories": {
+    "travel": 8000,
+    "accommodation": 12000,
+    "food": 4000,
+    "activities": 3000,
+    "miscellaneous": 2000
+  },
+  "currency": "INR"
+}
